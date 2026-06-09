@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Диана Приходько — AI-специалист, разработчик AI-ботов и AI-агентов. Создаю цифровые продукты нового поколения.">
+  <meta name="keywords" content="AI-боты, AI-агенты, разработка, автоматизация, prompt engineering, vibe coding">
+  <meta name="author" content="Диана Приходько">
+  <title>Диана Приходько — AI-специалист | AI-боты и цифровые продукты</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="aurora-bg" aria-hidden="true">
+    <div class="aurora-layer aurora-layer--1"></div>
+    <div class="aurora-layer aurora-layer--2"></div>
+    <div class="aurora-layer aurora-layer--3"></div>
+    <div class="aurora-stars"></div>
+  </div>
+
+  <div class="cursor" id="cursor" aria-hidden="true"></div>
+  <div class="cursor-trail" id="cursorTrail" aria-hidden="true"></div>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#" class="logo" aria-label="Диана Приходько — на главную">
+        <span class="logo__name">Диана Приходько</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Открыть меню" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="#about" class="nav__link">Обо мне</a>
+        <a href="#services" class="nav__link">Услуги</a>
+        <a href="#projects" class="nav__link">Проекты</a>
+        <a href="#contact" class="nav__link nav__link--cta">Связаться</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="hero__eyebrow reveal">AI-специалист · Разработчик AI-ботов · Vibe Coder · Prompt-инженер</p>
+          <h1 class="hero__title reveal reveal--delay-1">
+            Создаю AI-ботов, AI-агентов и&nbsp;цифровые продукты нового поколения
+          </h1>
+          <p class="hero__subtitle reveal reveal--delay-2">
+            Помогаю экспертам и бизнесу создавать AI-ботов, AI-агентов, сайты, приложения и автоматизации — от идеи до готового решения.
+          </p>
+          <div class="hero__actions reveal reveal--delay-3">
+            <a href="#contact" class="btn btn--primary interactive">Обсудить проект</a>
+            <a href="#projects" class="btn btn--secondary interactive">Посмотреть проекты</a>
+          </div>
+          <div class="hero__tags reveal reveal--delay-4">
+            <span class="tag">AI Bots</span>
+            <span class="tag">AI Agents</span>
+            <span class="tag">Automation</span>
+            <span class="tag">Web Development</span>
+            <span class="tag">Digital Products</span>
+            <span class="tag">Prompt Engineering</span>
+          </div>
+        </div>
+        <div class="hero__visual reveal reveal--delay-2">
+          <div class="hero-photo">
+            <div class="hero-photo__glow" aria-hidden="true"></div>
+            <div class="hero-photo__ring" aria-hidden="true"></div>
+            <div class="hero-photo__frame">
+              <img
+                src="Диана VC.png"
+                alt="Диана Приходько — AI-специалист, разработчик AI-ботов и цифровых продуктов"
+                class="hero-photo__img"
+                width="480"
+                height="600"
+                loading="eager"
+                fetchpriority="high"
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container about__grid">
+        <div class="about__photo reveal">
+          <div class="about-photo">
+            <img
+              src="Диана VC 2.png"
+              alt="Диана Приходько"
+              class="about-photo__img"
+              width="560"
+              height="448"
+              loading="lazy"
+            >
+          </div>
+        </div>
+        <div class="about__text">
+          <div class="section__header reveal">
+            <span class="section__label">Обо мне</span>
+            <h2 class="section__title">Технологии работают лучше всего тогда, когда помогают решать реальные задачи.</h2>
+          </div>
+          <div class="about__content reveal reveal--delay-1">
+            <p>Я работаю на стыке искусственного интеллекта, автоматизации, разработки и цифрового дизайна.</p>
+            <p>Создаю решения, которые помогают бизнесу экономить время, повышать эффективность процессов и запускать новые продукты быстрее.</p>
+            <p>От идеи и проектирования до запуска и сопровождения — сопровождаю весь путь создания цифрового продукта.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Roles -->
+    <section class="section section--alt" id="roles">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label">Мои роли</span>
+          <h2 class="section__title">Экспертиза на стыке AI и разработки</h2>
+        </div>
+        <div class="grid grid--roles">
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">✦</div>
+            <h3 class="card__title">AI-специалист</h3>
+            <p class="card__text">Помогаю использовать возможности искусственного интеллекта для создания современных цифровых решений.</p>
+          </article>
+          <article class="card reveal reveal--delay-1">
+            <div class="card__icon" aria-hidden="true">◈</div>
+            <h3 class="card__title">Разработчик AI-ботов и AI-агентов</h3>
+            <p class="card__text">Создаю интеллектуальных помощников для бизнеса, экспертов и компаний на основе баз знаний, документов и внутренних процессов.</p>
+          </article>
+          <article class="card reveal reveal--delay-2">
+            <div class="card__icon" aria-hidden="true">⚡</div>
+            <h3 class="card__title">Vibe Coder</h3>
+            <p class="card__text">Быстро превращаю идеи в работающие продукты с использованием современных AI-инструментов разработки.</p>
+          </article>
+          <article class="card reveal reveal--delay-3">
+            <div class="card__icon" aria-hidden="true">◎</div>
+            <h3 class="card__title">Prompt-инженер</h3>
+            <p class="card__text">Разрабатываю эффективные промпты, AI-сценарии и системы взаимодействия с нейросетями для получения качественного и предсказуемого результата.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label">Что я создаю</span>
+          <h2 class="section__title">Цифровые решения под ваши задачи</h2>
+        </div>
+        <div class="grid grid--services">
+          <article class="service-card reveal">
+            <h3 class="service-card__title">AI-боты</h3>
+            <ul class="service-card__list">
+              <li>консультанты</li>
+              <li>помощники по продажам</li>
+              <li>поддержка клиентов</li>
+              <li>обработка заявок</li>
+              <li>помощники для экспертов</li>
+            </ul>
+          </article>
+          <article class="service-card reveal reveal--delay-1">
+            <h3 class="service-card__title">AI-агенты</h3>
+            <ul class="service-card__list">
+              <li>агенты по базе знаний</li>
+              <li>корпоративные помощники</li>
+              <li>интеллектуальный поиск по документам</li>
+              <li>внутренние AI-системы</li>
+            </ul>
+          </article>
+          <article class="service-card reveal reveal--delay-2">
+            <h3 class="service-card__title">Сайты и лендинги</h3>
+            <ul class="service-card__list">
+              <li>персональные сайты</li>
+              <li>сайты экспертов</li>
+              <li>корпоративные сайты</li>
+              <li>продающие лендинги</li>
+              <li>сайты услуг</li>
+            </ul>
+          </article>
+          <article class="service-card reveal reveal--delay-3">
+            <h3 class="service-card__title">Веб-приложения</h3>
+            <ul class="service-card__list">
+              <li>личные кабинеты</li>
+              <li>онлайн-сервисы</li>
+              <li>образовательные платформы</li>
+              <li>цифровые продукты</li>
+            </ul>
+          </article>
+          <article class="service-card reveal">
+            <h3 class="service-card__title">Мобильные приложения</h3>
+            <ul class="service-card__list">
+              <li>Android</li>
+              <li>iOS</li>
+              <li>приложения для бизнеса</li>
+              <li>приложения для образовательных проектов</li>
+            </ul>
+          </article>
+          <article class="service-card reveal reveal--delay-1">
+            <h3 class="service-card__title">Telegram Mini Apps</h3>
+            <ul class="service-card__list">
+              <li>сервисы внутри Telegram</li>
+              <li>личные кабинеты</li>
+              <li>программы лояльности</li>
+              <li>образовательные продукты</li>
+            </ul>
+          </article>
+          <article class="service-card reveal reveal--delay-2">
+            <h3 class="service-card__title">Автоматизация бизнеса</h3>
+            <ul class="service-card__list">
+              <li>обработка заявок</li>
+              <li>работа с клиентами</li>
+              <li>автоматизация коммуникации</li>
+              <li>оптимизация процессов</li>
+            </ul>
+          </article>
+          <article class="service-card reveal reveal--delay-3">
+            <h3 class="service-card__title">AI-фотостудии</h3>
+            <ul class="service-card__list">
+              <li>деловые фотосессии</li>
+              <li>контент для личного бренда</li>
+              <li>визуал для бизнеса</li>
+              <li>рекламные материалы</li>
+            </ul>
+          </article>
+          <article class="service-card reveal">
+            <h3 class="service-card__title">AI-видео и анимация</h3>
+            <ul class="service-card__list">
+              <li>рекламные ролики</li>
+              <li>презентации</li>
+              <li>визуальные истории</li>
+              <li>AI-мультфильмы</li>
+            </ul>
+          </article>
+          <article class="service-card reveal reveal--delay-1">
+            <h3 class="service-card__title">MVP и стартапы</h3>
+            <ul class="service-card__list">
+              <li>быстрый запуск продукта</li>
+              <li>проверка гипотез</li>
+              <li>прототипирование</li>
+              <li>упаковка идеи</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section section--alt" id="skills">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label">Компетенции</span>
+          <h2 class="section__title">Инструменты и технологии</h2>
+        </div>
+        <div class="grid grid--skills">
+          <article class="skill-card reveal">
+            <h3 class="skill-card__title">Искусственный интеллект</h3>
+            <div class="skill-card__tags">
+              <span>ChatGPT</span>
+              <span>Claude</span>
+              <span>Gemini</span>
+              <span>Perplexity</span>
+              <span>AI Agents</span>
+              <span>Prompt Engineering</span>
+            </div>
+          </article>
+          <article class="skill-card reveal reveal--delay-1">
+            <h3 class="skill-card__title">Разработка</h3>
+            <div class="skill-card__tags">
+              <span>Cursor</span>
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>GitHub</span>
+              <span>Vibe Coding</span>
+            </div>
+          </article>
+          <article class="skill-card reveal reveal--delay-2">
+            <h3 class="skill-card__title">AI-дизайн и визуал</h3>
+            <div class="skill-card__tags">
+              <span>Midjourney</span>
+              <span>Leonardo AI</span>
+              <span>Ideogram</span>
+              <span>Krea</span>
+              <span>Flux</span>
+            </div>
+          </article>
+          <article class="skill-card reveal reveal--delay-3">
+            <h3 class="skill-card__title">Автоматизация</h3>
+            <div class="skill-card__tags">
+              <span>AI Workflows</span>
+              <span>Базы знаний</span>
+              <span>AI-ассистенты</span>
+              <span>AI-боты</span>
+              <span>Автоматизация бизнес-процессов</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label">Мои проекты</span>
+          <h2 class="section__title">Реализованные решения</h2>
+        </div>
+        <div class="grid grid--projects">
+          <article class="project-card reveal">
+            <div class="project-card__badge">Mobile App</div>
+            <h3 class="project-card__title">My Transformation</h3>
+            <p class="project-card__desc">Мобильное приложение для программ трансформации образа жизни.</p>
+            <ul class="project-card__features">
+              <li>личный кабинет</li>
+              <li>программы питания</li>
+              <li>игровые механики</li>
+              <li>администрирование контента</li>
+              <li>управление доступами</li>
+              <li>AI-помощник</li>
+              <li>система мотивации пользователей</li>
+            </ul>
+          </article>
+          <article class="project-card reveal reveal--delay-1">
+            <div class="project-card__badge">Web App</div>
+            <h3 class="project-card__title">Family Budget Lite</h3>
+            <p class="project-card__desc">Веб-приложение для учёта семейного бюджета: доходы, расходы, аналитика по категориям и контроль финансовых целей.</p>
+            <ul class="project-card__features">
+              <li>учёт доходов и расходов</li>
+              <li>фильтр и мини-аналитика по категориям</li>
+              <li>экспорт и импорт данных в JSON</li>
+              <li>прогресс по цели накоплений</li>
+              <li>OCR и QR-сканирование чеков</li>
+              <li>светлая и тёмная тема</li>
+            </ul>
+            <a href="https://diana-pr0.github.io/family-budget/" class="project-card__link interactive" target="_blank" rel="noopener noreferrer">
+              Открыть проект →
+            </a>
+          </article>
+          <article class="project-card reveal reveal--delay-2">
+            <div class="project-card__badge">AI Bot</div>
+            <h3 class="project-card__title">AI-бот для консультаций</h3>
+            <p class="project-card__desc">Интеллектуальный помощник для обработки обращений клиентов и работы с базой знаний компании.</p>
+            <ul class="project-card__features">
+              <li>ответы на вопросы</li>
+              <li>выявление потребностей</li>
+              <li>рекомендации услуг</li>
+              <li>передача клиента менеджеру</li>
+            </ul>
+          </article>
+          <article class="project-card reveal reveal--delay-3">
+            <div class="project-card__badge">Healthcare</div>
+            <h3 class="project-card__title">Медицинские проекты</h3>
+            <p class="project-card__desc">Разработка сайтов и цифровых решений для специалистов и медицинских центров.</p>
+          </article>
+          <article class="project-card reveal reveal--delay-4">
+            <div class="project-card__badge">AI Visual</div>
+            <h3 class="project-card__title">AI-фотостудии</h3>
+            <p class="project-card__desc">Создание коммерческого визуального контента с помощью искусственного интеллекта.</p>
+          </article>
+        </div>
+        <div class="projects__channel reveal">
+          <p>Больше работ и кейсов — в моём Telegram-канале</p>
+          <a href="https://t.me/Prikhodko_neiro" class="btn btn--secondary interactive" target="_blank" rel="noopener noreferrer">
+            @Prikhodko_neiro
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why -->
+    <section class="section section--alt" id="why">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label">Почему со мной работают</span>
+          <h2 class="section__title">Результат, скорость и ясность</h2>
+        </div>
+        <div class="grid grid--why">
+          <article class="why-card reveal">
+            <span class="why-card__num">01</span>
+            <h3 class="why-card__title">Комплексный подход</h3>
+            <p class="why-card__text">Соединяю AI, разработку, маркетинг, дизайн и бизнес-задачи в единую систему.</p>
+          </article>
+          <article class="why-card reveal reveal--delay-1">
+            <span class="why-card__num">02</span>
+            <h3 class="why-card__title">Быстрый запуск</h3>
+            <p class="why-card__text">Помогаю перейти от идеи к работающему прототипу без многомесячной разработки.</p>
+          </article>
+          <article class="why-card reveal reveal--delay-2">
+            <span class="why-card__num">03</span>
+            <h3 class="why-card__title">Понятная коммуникация</h3>
+            <p class="why-card__text">Объясняю сложные технологии простым языком.</p>
+          </article>
+          <article class="why-card reveal reveal--delay-3">
+            <span class="why-card__num">04</span>
+            <h3 class="why-card__title">Ориентация на результат</h3>
+            <p class="why-card__text">Каждое решение создаётся под конкретную задачу и ожидаемый результат.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Audience -->
+    <section class="section" id="audience">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label">Для кого</span>
+          <h2 class="section__title">Кому подойдёт сотрудничество</h2>
+        </div>
+        <div class="audience reveal reveal--delay-1">
+          <span class="audience__item">эксперты</span>
+          <span class="audience__item">наставники</span>
+          <span class="audience__item">медицинские специалисты</span>
+          <span class="audience__item">клиники</span>
+          <span class="audience__item">образовательные проекты</span>
+          <span class="audience__item">онлайн-школы</span>
+          <span class="audience__item">предприниматели</span>
+          <span class="audience__item">малый бизнес</span>
+          <span class="audience__item">стартапы</span>
+          <span class="audience__item">компании, внедряющие AI</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Approach -->
+    <section class="section section--alt" id="approach">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__label">Мой подход</span>
+          <h2 class="section__title">От идеи до запуска</h2>
+        </div>
+        <ol class="steps reveal reveal--delay-1">
+          <li class="steps__item">
+            <span class="steps__num">01</span>
+            <p class="steps__text">Анализирую задачу и цели проекта.</p>
+          </li>
+          <li class="steps__item">
+            <span class="steps__num">02</span>
+            <p class="steps__text">Продумываю архитектуру решения.</p>
+          </li>
+          <li class="steps__item">
+            <span class="steps__num">03</span>
+            <p class="steps__text">Подбираю AI-инструменты и технологии.</p>
+          </li>
+          <li class="steps__item">
+            <span class="steps__num">04</span>
+            <p class="steps__text">Создаю прототип.</p>
+          </li>
+          <li class="steps__item">
+            <span class="steps__num">05</span>
+            <p class="steps__text">Разрабатываю продукт.</p>
+          </li>
+          <li class="steps__item">
+            <span class="steps__num">06</span>
+            <p class="steps__text">Тестирую и запускаю.</p>
+          </li>
+          <li class="steps__item">
+            <span class="steps__num">07</span>
+            <p class="steps__text">Помогаю развивать проект после запуска.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Manifest -->
+    <section class="section manifest" id="manifest">
+      <div class="container">
+        <blockquote class="manifest__quote reveal">
+          <p>Искусственный интеллект открывает новые возможности для бизнеса, образования и творчества.</p>
+          <p>Технологии помогают создавать продукты быстрее, автоматизировать процессы и освобождать время для действительно важных задач.</p>
+          <p>Моя работа — превращать возможности AI в реальные инструменты, которыми удобно пользоваться каждый день.</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact__inner reveal">
+          <span class="section__label">Контакты</span>
+          <h2 class="contact__title">Давайте обсудим ваш проект</h2>
+          <p class="contact__text">Если вы хотите создать AI-бота, AI-агента, сайт, приложение или автоматизировать процессы — буду рада помочь.</p>
+          <div class="contact__actions">
+            <a href="https://t.me/Diana_Pr0" class="btn btn--primary btn--large interactive" target="_blank" rel="noopener noreferrer">
+              Написать в Telegram
+            </a>
+            <a href="https://t.me/Prikhodko_neiro" class="btn btn--secondary btn--large interactive" target="_blank" rel="noopener noreferrer">
+              Канал с работами
+            </a>
+          </div>
+          <div class="contact__links">
+            <a href="https://t.me/Diana_Pr0" class="contact__link interactive" target="_blank" rel="noopener noreferrer">
+              <span class="contact__link-label">Личный Telegram</span>
+              <span class="contact__link-handle">@Diana_Pr0</span>
+            </a>
+            <a href="https://t.me/Prikhodko_neiro" class="contact__link interactive" target="_blank" rel="noopener noreferrer">
+              <span class="contact__link-label">Telegram-канал</span>
+              <span class="contact__link-handle">@Prikhodko_neiro</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">&copy; 2026 Диана Приходько.</p>
+      <p class="footer__roles">AI-специалист · Разработчик AI-ботов и AI-агентов · Vibe Coder · Prompt-инженер</p>
+      <p class="footer__social">
+        <a href="https://t.me/Diana_Pr0" target="_blank" rel="noopener noreferrer">@Diana_Pr0</a>
+        <span aria-hidden="true">·</span>
+        <a href="https://t.me/Prikhodko_neiro" target="_blank" rel="noopener noreferrer">@Prikhodko_neiro</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
